@@ -1,11 +1,14 @@
 {
   "name": "questionpunk",
+  "displayName": "QuestionPunk",
   "version": "1.2.0",
   "description": "Create and review survey drafts, publish requested studies, and analyze QuestionPunk results.",
   "author": {
     "name": "QuestionPunk"
   },
   "homepage": "https://app.questionpunk.com",
+  "repository": "https://github.com/questionpunk/claude-plugin",
+  "documentationUrl": "https://www.questionpunk.com/features/mcp-server",
   "keywords": [
     "research",
     "surveys",
