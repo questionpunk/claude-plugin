@@ -17,7 +17,7 @@ From the QuestionPunk marketplace, run these commands in Claude Code.
 
 To try an unpacked copy instead, start `claude --plugin-dir /absolute/path/to/questionpunk`. Use `/mcp` to sign in, then ask “Which QuestionPunk account am I using?” If Claude cannot find your studies, check the account and permissions before making changes.
 
-Version 1.3.0 uses hosted servers. `questionpunk` connects through OAuth at `https://app.questionpunk.com/api/v1`. Before sign-in, `questionpunk-start` at `https://mcp.questionpunk.com/start` can turn a draft into a guest link. Anyone with that link can see the draft, so keep sensitive details out. No local server or API key is needed.
+Version 1.3.1 uses hosted servers. `questionpunk` connects through OAuth at `https://app.questionpunk.com/api/v1`. Before sign-in, `questionpunk-start` at `https://mcp.questionpunk.com/start` can turn a draft into a guest link. Anyone with that link can see the draft, so keep sensitive details out. No local server or API key is needed.
 
 ## Try it
 
