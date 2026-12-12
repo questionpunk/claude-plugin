@@ -1,6 +1,6 @@
 {
   "name": "questionpunk",
-  "version": "1.3.0",
+  "version": "1.3.1",
   "description": "Build surveys, quizzes and AI interviews, test a website with AI personas or participants, and analyze responses with sources.",
   "author": {
     "name": "QuestionPunk"
@@ -16,5 +16,5 @@
   "documentationUrl": "https://www.questionpunk.com/features/mcp-server",
   "privacyPolicyUrl": "https://www.questionpunk.com/legal",
   "license": "Proprietary",
-  "icon": "./assets/logo.png"
+  "icon": "./.claude-plugin/icon.png"
 }
