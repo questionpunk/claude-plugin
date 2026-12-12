@@ -8,10 +8,10 @@
     {
       "name": "questionpunk",
       "source": "./",
-      "description": "Create and review survey drafts, publish requested studies, and analyze QuestionPunk results."
+      "description": "Build surveys, quizzes and AI interviews, test a website with AI personas or participants, and analyze responses with sources."
     }
   ],
   "metadata": {
-    "description": "QuestionPunk survey creation, review, management, and research analysis."
+    "description": "QuestionPunk surveys, interviews, usability tests and results analysis."
   }
 }
